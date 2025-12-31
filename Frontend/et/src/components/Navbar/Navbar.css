@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #1976d2;
+  color: white;
+}
+
+.navbar-title {
+  cursor: pointer;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-right button {
+  background: white;
+  color: #1976d2;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.logout-btn {
+  background: #d32f2f;
+  color: white;
+}
+
+.profile {
+  margin-left: 10px;
+}
